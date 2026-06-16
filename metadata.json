@@ -1,0 +1,6 @@
+{
+  "name": "POLAI EDUCATION HUB SSC CGL MOCK TEST",
+  "description": "A high-fidelity full-length 100-question offline SSC CGL Tier-I Mock Test interface with sectional timers, detailed results, and sound feedback modeled on Testbook system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
